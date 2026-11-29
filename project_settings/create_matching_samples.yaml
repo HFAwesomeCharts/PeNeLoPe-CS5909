@@ -1,0 +1,34 @@
+# -----------------------------------------------------------
+# YAML file defining how match sampling fields will be handled 
+# for the CSV files below
+# -----------------------------------------------------------
+
+# Load main file information into a variable called main_params
+
+main_params:
+  year_fields:
+    - csv_file: SEC_board_formatted_2020_2024
+      year_field: corp_year
+    - csv_file: c3_trustee_formatted_2020_2024
+      year_field: c3_year
+    - csv_file: FEC_cmte_formatted_2020_2024
+      year_field: fec_cmte_cycle
+    - csv_file: FEC_cand_formatted_2020_2024
+      year_field: fec_cand_cycle
+    - csv_file: FEC_ind_formatted_2020_2024
+      year_field: fec_ind_cycle
+    - csv_file: IRS_8872_formatted_2020_2024
+      year_field: irs_8872_combo_cycle
+    - csv_file: IRS_skeda_formatted_2020_2024
+      year_field: irs_skeda_year
+    - csv_file: IRS_skedb_formatted_2020_2024
+      year_field: irs_skedb_year
+    - csv_file: pf_grants_formatted_2020_2024
+      year_field: pf_year
+    - csv_file: c3_recipients_formatted_2020_2024
+      year_field: c3_year
+#   column_definitions:
+#     - coldef: "output_columns_polspend_c3_basic"
+#     - coldef: "output_columns_polspend_c3_skedc"
+ #    - coldef: "output_columns_polspend_c3_skedr_part_ii"
+#     - coldef: "output_columns_polspend_c3_skedr_part_v"
