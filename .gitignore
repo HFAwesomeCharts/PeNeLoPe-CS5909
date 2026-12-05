@@ -1,5 +1,7 @@
 # Files to ignore
-data/
+data/*
+!data/raw_data_template_csvs/
+!data/raw_data_template_csvs/**
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
