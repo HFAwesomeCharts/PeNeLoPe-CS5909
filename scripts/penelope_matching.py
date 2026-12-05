@@ -454,7 +454,7 @@ def normalize_org_name(name):
     tokens = [ORG_NAME_SYNONYMS.get(token, token) for token in tokens]
     return " ".join(tokens)
 
-_SYNONYMS_FILE    = Path(__file__).parent / "org_name_synonyms.json"
+_SYNONYMS_FILE    = Path(__file__).parent / "../settings/org_name_synonyms.json"
 ORG_NAME_SYNONYMS = load_org_synonyms(_SYNONYMS_FILE)
 
 # ============================================================
